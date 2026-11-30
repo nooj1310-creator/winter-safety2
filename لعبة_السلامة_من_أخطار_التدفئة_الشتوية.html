@@ -1,0 +1,2159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="sticker">
+  <title>مغامرة بطلة الأمان الشتوي — مبادرة وعي يحمي ومجتمع عطاء 113</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=DM+Sans:ital,opsz,wght@0,9..40,400..900;1,9..40,400..900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Sticker style) */
+      --background: #fef7ff;
+      --surface-container-low: #ffffff;
+      --surface-container: #f8eef8;
+      --surface-container-high: #f2e8f2;
+
+      /* Ink */
+      --on-surface: #2e1a28;
+      --on-surface-variant: #604868;
+
+      /* Rules */
+      --outline: #907898;
+      --outline-variant: #dcc8e0;
+
+      /* Accents */
+      --primary: #c2207f;
+      --on-primary: #ffffff;
+      --primary-container: #f080c0;
+      --on-primary-container: #2e1a28;
+      --secondary: #7c52aa;
+      --tertiary: #0096cc;
+      --error: #c53030;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #c2207f;
+      --data-2: #7c52aa;
+      --data-3: #0096cc;
+      --data-4: #d96a00;
+      --data-context: #c8b8d0;
+
+      /* Fonts */
+      --font-headline: 'Cairo', 'DM Sans', sans-serif;
+      --font-body: 'Cairo', 'DM Sans', sans-serif;
+      --font-label: 'Cairo', 'DM Sans', sans-serif;
+
+      /* Shape */
+      --rounded: 1.25rem;
+      --rounded-lg: 2rem;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --shadow-pink: 0 4px 16px rgb(224 64 160 / 0.2);
+      --shadow-pink-deep: 0 10px 28px rgb(224 64 160 / 0.32);
+      --shadow-grape: 0 4px 16px rgb(124 82 170 / 0.2);
+      --shadow-sky: 0 4px 16px rgb(0 150 204 / 0.2);
+      --shadow-warm: 0 4px 16px rgb(217 106 0 / 0.2);
+      --shadow-green: 0 4px 16px rgb(19 121 91 / 0.2);
+      --shadow-red: 0 4px 16px rgb(197 48 48 / 0.2);
+      --pop-scale: scale(1.03);
+      --lift: translateY(-4px);
+      --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+      /* Semantic tokens */
+      --positive: #13795b;
+      --on-positive: #ffffff;
+      --positive-container: #d1fae5;
+      --on-positive-container: #064e3b;
+      --warning: #b45309;
+      --warning-container: #fef3c7;
+      --on-warning-container: #78350f;
+      --error-container: #fee2e2;
+      --on-error-container: #7f1d1d;
+      --secondary-container: #ede9fe;
+      --on-secondary-container: #4c1d95;
+      --warm-accent-bg: #fff3e0;
+      --focus: var(--primary);
+
+      /* SVG Room palette tokens */
+      --room-wall: #fff5fb;
+      --room-wall-shade: #f8e6f2;
+      --room-floor: #f7dfc5;
+      --room-floor-line: #e2c2a2;
+      --room-rug: #f9c8e3;
+      --room-rug-stripe: #e89ac5;
+      --room-sky: #cceeff;
+      --room-window-frame: #7c52aa;
+      --room-curtain: #d96a00;
+      --room-curtain-shade: #b85600;
+      --room-sofa: #9b6ec7;
+      --room-sofa-cushion: #cbb0e8;
+      --room-heater-body: #ffffff;
+      --room-heater-trim: #604868;
+      --room-coil-hot: #e53e3e;
+      --room-coil-off: #c8b8d0;
+      --room-clothes: #0096cc;
+      --room-wood: #a16207;
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2.15rem, 1.4rem + 2.8vw, 3.5rem);
+      --headline-size: clamp(1.6rem, 1.2rem + 1.5vw, 2.25rem);
+      --subhead-size: clamp(1.18rem, 1.05rem + 0.5vw, 1.45rem);
+      --body-size: clamp(1.02rem, 0.98rem + 0.22vw, 1.15rem);
+      --label-size: clamp(0.8rem, 0.76rem + 0.12vw, 0.9rem);
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { overflow-x: clip; margin: 0; padding: 0; }
+    header { position: static !important; }
+
+    body {
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.7;
+      color: var(--on-surface);
+      background-color: var(--background);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
+    h1, h2, h3, h4, p, ul, ol {
+      margin-top: 0;
+      letter-spacing: 0;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-lg);
+      max-width: 1120px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Hero & Header */
+    .hero-panel {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--shadow-pink);
+      padding: var(--space-xl);
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .hero-top-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    .badge-pill.grape {
+      background: var(--secondary-container);
+      color: var(--on-secondary-container);
+    }
+
+    .badge-pill.warm {
+      background: var(--warning-container);
+      color: var(--on-warning-container);
+    }
+
+    .badge-pill.safe {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+    }
+
+    .display-title {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      font-size: var(--display-size);
+      line-height: 1.18;
+      color: var(--on-surface);
+      margin-bottom: var(--space-sm);
+    }
+
+    .display-title em {
+      font-style: normal;
+      color: var(--primary);
+    }
+
+    .hero-lede {
+      font-size: var(--subhead-size);
+      color: var(--on-surface-variant);
+      max-width: 62ch;
+      line-height: 1.65;
+      margin-bottom: 0;
+    }
+
+    /* Scoreboard Strip */
+    .scoreboard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .stat-card {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      box-shadow: var(--shadow-sky);
+    }
+
+    .stat-card.pink-tint { box-shadow: var(--shadow-pink); }
+    .stat-card.grape-tint { box-shadow: var(--shadow-grape); }
+    .stat-card.warm-tint { box-shadow: var(--shadow-warm); }
+
+    .stat-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .stat-value {
+      font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.75rem);
+      font-weight: 900;
+      color: var(--on-surface);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-value.accent { color: var(--primary); }
+    .stat-value.safe { color: var(--positive); }
+
+    .progress-track {
+      width: 100%;
+      height: 14px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+      margin-top: var(--space-xs);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--tertiary);
+      border-radius: var(--rounded-full);
+      transition: width var(--dur-long) var(--ease-bounce);
+    }
+
+    /* Quran & Hadith Grounding Strip */
+    .wisdom-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .wisdom-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      box-shadow: var(--shadow-warm);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .wisdom-card:nth-child(2) {
+      box-shadow: var(--shadow-grape);
+    }
+
+    .wisdom-quote {
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      color: var(--on-surface);
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    .wisdom-note {
+      font-size: 0.95rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    /* Section Headings */
+    .section-block {
+      display: grid;
+      gap: var(--space-lg);
+      padding-top: var(--space-md);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .section-title {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--headline-size);
+      color: var(--on-surface);
+      line-height: 1.25;
+      margin: 0;
+    }
+
+    .section-subtitle {
+      color: var(--on-surface-variant);
+      max-width: 65ch;
+      margin: 0;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border: none;
+      border-radius: var(--rounded-full);
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  box-shadow var(--dur-short) var(--ease-out),
+                  background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .btn:hover:not(:disabled) { transform: var(--pop-scale); }
+    .btn:active:not(:disabled) { transform: scale(0.97); }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--shadow-pink);
+    }
+    .btn-primary:hover:not(:disabled) { box-shadow: var(--shadow-pink-deep); }
+
+    .btn-secondary {
+      background: var(--secondary);
+      color: var(--on-primary);
+      box-shadow: var(--shadow-grape);
+    }
+
+    .btn-safe {
+      background: var(--positive);
+      color: var(--on-positive);
+      box-shadow: var(--shadow-green);
+    }
+
+    .btn-soft {
+      background: var(--surface-container);
+      color: var(--on-surface);
+      border: 2px solid var(--outline-variant);
+    }
+    .btn-soft:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+
+    /* Section 1: Interactive Room Challenge */
+    .room-workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    .room-stage-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--shadow-sky);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .layer-toggle-bar {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      background: var(--surface-container-high);
+      padding: var(--space-xs);
+      border-radius: var(--rounded-full);
+      width: fit-content;
+      max-width: 100%;
+    }
+
+    .layer-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border: none;
+      border-radius: var(--rounded-full);
+      background: transparent;
+      color: var(--on-surface-variant);
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  background-color var(--dur-short) var(--ease-in-out),
+                  color var(--dur-short) var(--ease-in-out);
+    }
+
+    .layer-btn:hover { transform: var(--pop-scale); }
+
+    .layer-btn.active-danger {
+      background: var(--error);
+      color: var(--on-error);
+      box-shadow: var(--shadow-red);
+    }
+
+    .layer-btn.active-safe {
+      background: var(--positive);
+      color: var(--on-positive);
+      box-shadow: var(--shadow-green);
+    }
+
+    .room-svg-wrap {
+      width: 100%;
+      border-radius: var(--rounded);
+      overflow: hidden;
+      background: var(--room-wall);
+      border: 2px solid var(--outline-variant);
+      position: relative;
+    }
+
+    .room-svg-wrap svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* SVG Dynamic Layer Classes */
+    .svg-wall { fill: var(--room-wall); }
+    .svg-wall-shade { fill: var(--room-wall-shade); }
+    .svg-floor { fill: var(--room-floor); }
+    .svg-floor-line { stroke: var(--room-floor-line); stroke-width: 2; }
+    .svg-rug { fill: var(--room-rug); }
+    .svg-rug-stripe { fill: var(--room-rug-stripe); }
+    .svg-sky { fill: var(--room-sky); }
+    .svg-win-frame { fill: var(--room-window-frame); }
+    .svg-win-glass { fill: var(--surface-container-low); opacity: 0.75; }
+    .svg-curtain { fill: var(--room-curtain); }
+    .svg-curtain-shade { fill: var(--room-curtain-shade); }
+    .svg-sofa { fill: var(--room-sofa); }
+    .svg-sofa-cushion { fill: var(--room-sofa-cushion); }
+    .svg-heater-body { fill: var(--room-heater-body); stroke: var(--room-heater-trim); stroke-width: 3; }
+    .svg-heater-trim { fill: var(--room-heater-trim); }
+    .svg-coil-hot { fill: var(--room-coil-hot); }
+    .svg-coil-off { fill: var(--room-coil-off); }
+    .svg-clothes { fill: var(--room-clothes); }
+    .svg-danger-stroke { stroke: var(--error); fill: none; }
+    .svg-danger-fill { fill: var(--error); }
+    .svg-safe-stroke { stroke: var(--positive); fill: none; }
+    .svg-safe-fill { fill: var(--positive); }
+    .svg-breeze { stroke: var(--tertiary); stroke-width: 3.5; stroke-linecap: round; fill: none; }
+    .svg-cord { stroke: var(--on-surface); stroke-width: 4; stroke-linecap: round; fill: none; }
+    .svg-cord-warm { stroke: var(--data-4); stroke-width: 4; stroke-linecap: round; fill: none; }
+    .svg-label-text {
+      font-family: var(--font-body);
+      font-weight: 800;
+      font-size: 14px;
+      fill: var(--on-surface);
+    }
+    .svg-label-danger { fill: var(--error); font-weight: 800; font-size: 13px; font-family: var(--font-body); }
+    .svg-label-safe { fill: var(--positive); font-weight: 800; font-size: 13px; font-family: var(--font-body); }
+
+    .room-hotspot {
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce);
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .room-hotspot:hover {
+      transform: scale(1.03);
+    }
+
+    .room-hotspot .hotspot-halo {
+      fill: none;
+      stroke: var(--primary);
+      stroke-width: 4;
+      stroke-dasharray: 8 6;
+      opacity: 0;
+      transition: opacity var(--dur-short) var(--ease-out);
+    }
+
+    .room-hotspot.is-selected .hotspot-halo {
+      opacity: 1;
+    }
+
+    .room-svg-root.mode-danger .only-safe { display: none; }
+    .room-svg-root.mode-safe .only-danger { display: none; }
+
+    .room-item-pills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(130px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+
+    .room-pill-btn {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  background-color var(--dur-micro) var(--ease-out),
+                  box-shadow var(--dur-short) var(--ease-out);
+    }
+
+    .room-pill-btn:hover { transform: var(--pop-scale); }
+
+    .room-pill-btn.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-pink);
+    }
+
+    .room-pill-btn.secured:not(.active) {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+      border-color: var(--positive);
+    }
+
+    /* Room Inspection Detail Panel */
+    .inspector-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--shadow-pink);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .inspector-box {
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .inspector-box.danger-box {
+      background: var(--error-container);
+      color: var(--on-error-container);
+    }
+
+    .inspector-box.safe-box {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+    }
+
+    .inspector-box-title {
+      font-weight: 800;
+      font-size: 1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    /* Section 2: Golden Rules Quiz + Did You Know Cards */
+    .quiz-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      box-shadow: var(--shadow-grape);
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .quiz-nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .q-dots {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+
+    .q-dot-btn {
+      min-width: 44px;
+      min-height: 44px;
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .q-dot-btn:hover { transform: var(--pop-scale); }
+
+    .q-dot-btn.current {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-pink);
+    }
+
+    .q-dot-btn.answered-ok:not(.current) {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+      border-color: var(--positive);
+    }
+
+    .q-dot-btn.answered-try:not(.current) {
+      background: var(--warning-container);
+      color: var(--on-warning-container);
+      border-color: var(--warning);
+    }
+
+    .question-text {
+      font-size: clamp(1.2rem, 1.05rem + 0.6vw, 1.5rem);
+      font-weight: 800;
+      color: var(--on-surface);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .options-list {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .option-btn {
+      width: 100%;
+      min-height: 52px;
+      text-align: right;
+      padding: var(--space-md) var(--space-lg);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-size: 1.02rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  background-color var(--dur-micro) var(--ease-out),
+                  box-shadow var(--dur-short) var(--ease-out);
+    }
+
+    .option-btn:hover:not(:disabled) {
+      transform: var(--pop-scale);
+      background: var(--surface-container-high);
+      box-shadow: var(--shadow-pink);
+    }
+
+    .option-btn.opt-correct {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+      border-color: var(--positive);
+      box-shadow: var(--shadow-green);
+    }
+
+    .option-btn.opt-wrong {
+      background: var(--error-container);
+      color: var(--on-error-container);
+      border-color: var(--error);
+    }
+
+    .feedback-banner {
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      font-weight: 600;
+    }
+
+    .feedback-banner.is-correct {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+    }
+
+    .feedback-banner.is-hint {
+      background: var(--warning-container);
+      color: var(--on-warning-container);
+    }
+
+    .quiz-footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Did you know cards */
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .fact-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      box-shadow: var(--shadow-pink);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .fact-card:nth-child(3n+2) { box-shadow: var(--shadow-sky); }
+    .fact-card:nth-child(3n+3) { box-shadow: var(--shadow-grape); }
+
+    .fact-title {
+      font-weight: 800;
+      font-size: 1.08rem;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    /* Section 3: Emergency Sequencer */
+    .emergency-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      box-shadow: var(--shadow-warm);
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .warning-signs-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    .emergency-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    .step-choices, .step-timeline {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .step-choice-btn {
+      min-height: 56px;
+      padding: var(--space-md) var(--space-lg);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      text-align: right;
+      transition: transform var(--dur-short) var(--ease-bounce),
+                  box-shadow var(--dur-short) var(--ease-out);
+    }
+
+    .step-choice-btn:hover:not(:disabled) {
+      transform: var(--pop-scale);
+      box-shadow: var(--shadow-warm);
+    }
+
+    .step-choice-btn.used {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+      border-color: var(--positive);
+      opacity: 0.75;
+    }
+
+    .timeline-slot {
+      min-height: 56px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container);
+      border: 2px dashed var(--outline);
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+    }
+
+    .timeline-slot.filled {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+      border-style: solid;
+      border-color: var(--positive);
+      box-shadow: var(--shadow-green);
+    }
+
+    .slot-num {
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+      border-radius: var(--rounded-full);
+      background: var(--secondary);
+      color: var(--on-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+    }
+
+    .timeline-slot.filled .slot-num {
+      background: var(--positive);
+    }
+
+    /* Section 4: Family Checklist & Safety Code */
+    .final-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    .checklist-card, .certificate-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      box-shadow: var(--shadow-pink);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .certificate-card {
+      box-shadow: var(--shadow-sky);
+    }
+
+    .input-group {
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .input-label {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--on-surface);
+    }
+
+    .pill-input {
+      width: 100%;
+      min-height: 46px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .pill-input:focus {
+      border-color: var(--primary);
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      background: var(--surface-container);
+      cursor: pointer;
+      min-height: 44px;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .check-item:hover {
+      background: var(--surface-container-high);
+    }
+
+    .check-item input[type="checkbox"] {
+      width: 22px;
+      height: 22px;
+      margin-top: 3px;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .safety-code-box {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+      text-align: center;
+    }
+
+    .safety-code-box.unlocked {
+      background: var(--positive-container);
+      color: var(--on-positive-container);
+    }
+
+    .code-badge {
+      display: inline-block;
+      margin: 0 auto;
+      padding: var(--space-sm) var(--space-xl);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-low);
+      color: var(--primary);
+      font-family: 'DM Sans', var(--font-label);
+      font-weight: 900;
+      font-size: 1.4rem;
+      box-shadow: var(--shadow-pink);
+    }
+
+    .share-preview {
+      width: 100%;
+      min-height: 112px;
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      resize: vertical;
+    }
+
+    .footer-credits {
+      text-align: center;
+      padding: var(--space-lg) var(--space-md) var(--space-xl);
+      color: var(--on-surface-variant);
+      font-size: 0.92rem;
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .inline-status {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--positive);
+      min-height: 1.4em;
+    }
+
+    /* Container queries for adaptive internal grids */
+    .card-wrapper { container-type: inline-size; }
+
+    @container (max-width: 520px) {
+      .hero-panel, .quiz-card, .emergency-card, .checklist-card, .certificate-card {
+        padding: var(--space-lg);
+      }
+    }
+
+    /* Responsive layout */
+    @media (max-width: 860px) {
+      .room-workspace, .emergency-grid, .final-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-sm);
+        gap: var(--space-lg);
+      }
+      .hero-panel, .room-stage-card, .inspector-card, .quiz-card, .emergency-card, .checklist-card, .certificate-card {
+        padding: var(--space-md);
+      }
+      .layer-toggle-bar {
+        width: 100%;
+      }
+      .layer-btn {
+        flex: 1 1 auto;
+        justify-content: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+    <!-- Hero & Live Progress -->
+    <header class="hero-panel card-wrapper">
+      <div class="hero-top-badges">
+        <span class="badge-pill">
+          <i data-lucide="sparkles" aria-hidden="true"></i>
+          مبادرة «وعي يحمي»
+        </span>
+        <span class="badge-pill grape">
+          <i data-lucide="heart-handshake" aria-hidden="true"></i>
+          «مجتمع عطاء 113»
+        </span>
+        <span class="badge-pill warm">
+          <i data-lucide="shield-check" aria-hidden="true"></i>
+          توعية لطالبات المرحلة الابتدائية
+        </span>
+      </div>
+
+      <div>
+        <h1 class="display-title">مغامرة بطلة الأمان <em>الشتوي</em></h1>
+        <p class="hero-lede">
+          أهلاً بكِ يا بطلة! الشتاء جميل بدفئه ولمّة الأسرة، وهنا سنتعلّم معاً في أربعة تحديات ممتعة كيف نحافظ على دفء بيتنا بأمان، ونحمي أنفسنا وأسرتنا من أخطار التدفئة الشتوية.
+        </p>
+      </div>
+
+      <div class="scoreboard-grid" aria-live="polite">
+        <div class="stat-card pink-tint">
+          <span class="stat-label">
+            <i data-lucide="star" aria-hidden="true"></i>
+            نجوم الأمان المكتسبة
+          </span>
+          <span class="stat-value accent" id="stat-stars">0 / 14 نجمة</span>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-label">
+            <i data-lucide="gauge" aria-hidden="true"></i>
+            نسبة إتمام المغامرة
+          </span>
+          <span class="stat-value" id="stat-percent">0%</span>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+
+        <div class="stat-card warm-tint">
+          <span class="stat-label">
+            <i data-lucide="key-round" aria-hidden="true"></i>
+            حالة كود الأمان
+          </span>
+          <span class="stat-value" id="stat-code-status">قيد التحدي</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Grounding Quran & Hadith -->
+    <section class="wisdom-grid" aria-label="توجيهات إسلامية في حفظ النفس">
+      <article class="wisdom-card">
+        <span class="badge-pill safe">
+          <i data-lucide="book-open" aria-hidden="true"></i>
+          القرآن الكريم
+        </span>
+        <p class="wisdom-quote">
+          ﴿وَلَا تُلْقُوا بِأَيْدِيكُمْ إِلَى التَّهْلُكَةِ وَأَحْسِنُوا إِنَّ اللَّهَ يُحِبُّ الْمُحْسِنِينَ﴾ (البقرة: ١٩٥)
+        </p>
+        <p class="wisdom-note">
+          تعلّمنا الآية الكريمة أن حفظ النفس أمانة، وأن اتخاذ أسباب السلامة في بيوتنا من الإحسان الذي يحبه الله.
+        </p>
+      </article>
+
+      <article class="wisdom-card">
+        <span class="badge-pill grape">
+          <i data-lucide="sun" aria-hidden="true"></i>
+          الحديث الشريف
+        </span>
+        <p class="wisdom-quote">
+          قال رسول الله ﷺ: «لا تتركوا النار في بيوتكم حين تنامون» (متفق عليه)
+        </p>
+        <p class="wisdom-note">
+          إطفاء الدفاية والمدفأة قبل النوم وعند مغادرة الغرفة سُنّة نبوية كريمة، وحماية لنا ولأسرتنا.
+        </p>
+      </article>
+    </section>
+
+    <!-- Section 1: My Safe Winter Room Challenge -->
+    <section class="section-block" id="section-room">
+      <div class="section-header">
+        <h2 class="section-title">١. تحدي «غرفتي الشتوية الآمنة»</h2>
+        <p class="section-subtitle">
+          اضغطي على كل عنصر من عناصر الغرفة الأربعة لتري الخطر الخفي بالطبقة الحمراء، ثم بدّلي إلى طبقة الأمان الشتوي الخضراء لتتعرّفي على الحل الصحيح وتؤمّني العنصر.
+        </p>
+      </div>
+
+      <div class="room-workspace">
+        <div class="room-stage-card">
+          <div class="layer-toggle-bar" role="group" aria-label="تبديل طبقة الغرفة">
+            <button type="button" id="btn-layer-danger" class="layer-btn active-danger" onclick="setRoomLayer('danger')">
+              <i data-lucide="alert-triangle" aria-hidden="true"></i>
+              الطبقة الحمراء: اكتشفي الخطر
+            </button>
+            <button type="button" id="btn-layer-safe" class="layer-btn" onclick="setRoomLayer('safe')">
+              <i data-lucide="shield-check" aria-hidden="true"></i>
+              الطبقة الخضراء: الأمان الشتوي
+            </button>
+          </div>
+
+          <div class="room-svg-wrap">
+            <svg id="room-svg" class="room-svg-root mode-danger" viewBox="0 0 720 420" role="img" aria-label="رسم تفاعلي لغرفة شتوية يحتوي على الدفاية والسلك والمشترك والنافذة والستائر والأثاث">
+              <!-- Room Background -->
+              <rect x="0" y="0" width="720" height="305" class="svg-wall" />
+              <rect x="0" y="290" width="720" height="15" class="svg-wall-shade" />
+              <rect x="0" y="305" width="720" height="115" class="svg-floor" />
+              <line x1="0" y1="338" x2="720" y2="338" class="svg-floor-line" />
+              <line x1="0" y1="378" x2="720" y2="378" class="svg-floor-line" />
+              <!-- Cozy Rug -->
+              <ellipse cx="360" cy="365" rx="205" ry="38" class="svg-rug" />
+              <ellipse cx="360" cy="365" rx="165" ry="26" class="svg-rug-stripe" opacity="0.45" />
+
+              <!-- 1. Window & Ventilation -->
+              <g id="hotspot-window" class="room-hotspot is-selected" tabindex="0" role="button" aria-label="عنصر النافذة والتهوية" onclick="selectRoomItem('window')" onkeydown="handleRoomKey(event, 'window')">
+                <rect x="258" y="34" width="184" height="154" rx="22" class="hotspot-halo" />
+                <rect x="268" y="44" width="164" height="134" rx="16" class="svg-win-frame" />
+                <rect x="280" y="56" width="140" height="110" rx="10" class="svg-sky" />
+                <!-- Winter hills / snow -->
+                <circle cx="385" cy="84" r="14" class="svg-heater-body" opacity="0.9" />
+                <path d="M280 142 Q320 120 355 140 T420 135 L420 166 L280 166 Z" class="svg-wall-shade" />
+                <!-- Closed Window Pane (Danger) -->
+                <g class="only-danger">
+                  <rect x="280" y="56" width="140" height="110" rx="10" class="svg-win-glass" />
+                  <line x1="350" y1="56" x2="350" y2="166" stroke="var(--room-window-frame)" stroke-width="5" />
+                  <line x1="280" y1="111" x2="420" y2="111" stroke="var(--room-window-frame)" stroke-width="5" />
+                  <circle cx="350" cy="111" r="24" class="svg-danger-fill" opacity="0.2" />
+                  <text x="350" y="198" text-anchor="middle" class="svg-label-danger">نافذة مغلقة تماماً</text>
+                </g>
+                <!-- Slightly Open Window + Breeze (Safe) -->
+                <g class="only-safe">
+                  <rect x="280" y="56" width="112" height="110" rx="8" class="svg-win-glass" />
+                  <line x1="336" y1="56" x2="336" y2="166" stroke="var(--room-window-frame)" stroke-width="4" />
+                  <rect x="394" y="58" width="24" height="106" rx="4" fill="var(--positive-container)" opacity="0.5" />
+                  <path d="M412 88 Q386 80 368 92" class="svg-breeze" />
+                  <path d="M415 114 Q382 108 360 122" class="svg-breeze" />
+                  <path d="M412 138 Q388 134 372 146" class="svg-breeze" />
+                  <text x="350" y="198" text-anchor="middle" class="svg-label-safe">تهوية متجددة وآمنة</text>
+                </g>
+              </g>
+
+              <!-- 2. Curtains & Furniture -->
+              <g id="hotspot-curtains" class="room-hotspot" tabindex="0" role="button" aria-label="عنصر الستائر والأثاث" onclick="selectRoomItem('curtains')" onkeydown="handleRoomKey(event, 'curtains')">
+                <rect x="448" y="32" width="248" height="310" rx="24" class="hotspot-halo" />
+                <!-- Sofa -->
+                <rect x="515" y="218" width="155" height="92" rx="24" class="svg-sofa" />
+                <rect x="530" y="246" width="125" height="44" rx="14" class="svg-sofa-cushion" />
+                <rect x="502" y="245" width="28" height="65" rx="12" class="svg-sofa" />
+                <rect x="652" y="245" width="28" height="65" rx="12" class="svg-sofa" />
+                <!-- Curtain rod -->
+                <rect x="462" y="38" width="205" height="8" rx="4" class="svg-win-frame" />
+
+                <!-- Danger: curtain close to heater -->
+                <g class="only-danger">
+                  <path d="M466 46 Q456 155 432 278 L496 278 Q505 160 510 46 Z" class="svg-curtain" />
+                  <path d="M620 46 Q624 150 632 250 L664 250 Q660 150 658 46 Z" class="svg-curtain-shade" />
+                  <circle cx="438" cy="264" r="32" class="svg-danger-stroke" stroke-width="4" stroke-dasharray="6 4" />
+                  <text x="558" y="335" text-anchor="middle" class="svg-label-danger">الستارة والأثاث قريبان جداً!</text>
+                </g>
+
+                <!-- Safe: curtain tied back + 1m clearance -->
+                <g class="only-safe">
+                  <path d="M488 46 Q492 125 516 172 L538 172 Q530 115 528 46 Z" class="svg-curtain" />
+                  <path d="M620 46 Q624 140 632 215 L664 215 Q660 140 658 46 Z" class="svg-curtain-shade" />
+                  <line x1="395" y1="295" x2="500" y2="295" class="svg-safe-stroke" stroke-width="4" stroke-dasharray="6 4" />
+                  <circle cx="448" cy="295" r="14" class="svg-safe-fill" />
+                  <text x="448" y="299" text-anchor="middle" fill="var(--on-positive)" font-size="11" font-weight="800" font-family="var(--font-body)">١م</text>
+                  <text x="565" y="335" text-anchor="middle" class="svg-label-safe">مسافة آمنة نحو متر واحد</text>
+                </g>
+              </g>
+
+              <!-- 3. Cord & Power Strip -->
+              <g id="hotspot-cord" class="room-hotspot" tabindex="0" role="button" aria-label="عنصر السلك والمشترك" onclick="selectRoomItem('cord')" onkeydown="handleRoomKey(event, 'cord')">
+                <rect x="42" y="205" width="212" height="148" rx="22" class="hotspot-halo" />
+                <!-- Wall Outlet -->
+                <rect x="66" y="228" width="46" height="58" rx="12" class="svg-heater-body" />
+                <circle cx="89" cy="250" r="5" class="svg-heater-trim" />
+                <circle cx="89" cy="266" r="5" class="svg-heater-trim" />
+
+                <!-- Danger: overloaded power strip -->
+                <g class="only-danger">
+                  <path d="M90 268 Q115 318 145 315" class="svg-cord" />
+                  <rect x="135" y="295" width="96" height="28" rx="12" class="svg-heater-body" />
+                  <!-- Multiple plugs & sparks -->
+                  <path d="M155 295 Q150 265 132 252" class="svg-cord-warm" />
+                  <path d="M182 295 Q190 262 214 254" class="svg-cord-warm" />
+                  <path d="M210 295 Q245 305 290 296" class="svg-cord" />
+                  <path d="M168 282 L176 268 L184 282 L196 272" class="svg-danger-stroke" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <text x="150" y="346" text-anchor="middle" class="svg-label-danger">مشترك محمّل فوق طاقته!</text>
+                </g>
+
+                <!-- Safe: single dedicated outlet -->
+                <g class="only-safe">
+                  <rect x="78" y="246" width="22" height="24" rx="6" class="svg-safe-fill" />
+                  <path d="M100 258 Q170 315 290 298" class="svg-cord" />
+                  <circle cx="152" cy="296" r="14" class="svg-safe-fill" />
+                  <path d="M145 296 L150 301 L160 290" stroke="var(--on-positive)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                  <text x="148" y="346" text-anchor="middle" class="svg-label-safe">مصدر مناسب وسلك سليم</text>
+                </g>
+              </g>
+
+              <!-- 4. Heater -->
+              <g id="hotspot-heater" class="room-hotspot" tabindex="0" role="button" aria-label="عنصر الدفاية" onclick="selectRoomItem('heater')" onkeydown="handleRoomKey(event, 'heater')">
+                <rect x="275" y="206" width="136" height="142" rx="24" class="hotspot-halo" />
+                <!-- Heater Body -->
+                <rect x="290" y="232" width="106" height="92" rx="22" class="svg-heater-body" />
+                <rect x="304" y="324" width="18" height="10" rx="4" class="svg-heater-trim" />
+                <rect x="364" y="324" width="18" height="10" rx="4" class="svg-heater-trim" />
+
+                <!-- Danger: glowing hot coils + clothes draped on top -->
+                <g class="only-danger">
+                  <rect x="306" y="252" width="74" height="12" rx="6" class="svg-coil-hot" />
+                  <rect x="306" y="272" width="74" height="12" rx="6" class="svg-coil-hot" />
+                  <rect x="306" y="292" width="74" height="12" rx="6" class="svg-coil-hot" />
+                  <!-- Clothes on heater -->
+                  <path d="M296 238 Q343 216 392 238 L384 256 Q343 246 304 256 Z" class="svg-clothes" />
+                  <path d="M322 214 Q326 202 332 214" class="svg-danger-stroke" stroke-width="3" stroke-linecap="round" />
+                  <path d="M352 212 Q356 200 362 212" class="svg-danger-stroke" stroke-width="3" stroke-linecap="round" />
+                  <text x="343" y="356" text-anchor="middle" class="svg-label-danger">ملابس فوق الدفاية! خطر</text>
+                </g>
+
+                <!-- Safe: clean, turned off / guarded -->
+                <g class="only-safe">
+                  <rect x="306" y="252" width="74" height="12" rx="6" class="svg-coil-off" />
+                  <rect x="306" y="272" width="74" height="12" rx="6" class="svg-coil-off" />
+                  <rect x="306" y="292" width="74" height="12" rx="6" class="svg-coil-off" />
+                  <circle cx="343" cy="222" r="14" class="svg-safe-fill" />
+                  <path d="M336 222 L341 227 L351 216" stroke="var(--on-positive)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                  <text x="343" y="356" text-anchor="middle" class="svg-label-safe">آمنة ومطفأة عند النوم</text>
+                </g>
+              </g>
+            </svg>
+          </div>
+
+          <div class="room-item-pills" role="group" aria-label="اختيار عنصر من الغرفة">
+            <button type="button" class="room-pill-btn active" id="pill-window" onclick="selectRoomItem('window')">
+              <i data-lucide="wind" aria-hidden="true"></i>
+              النافذة والتهوية
+            </button>
+            <button type="button" class="room-pill-btn" id="pill-heater" onclick="selectRoomItem('heater')">
+              <i data-lucide="flame" aria-hidden="true"></i>
+              الدفاية
+            </button>
+            <button type="button" class="room-pill-btn" id="pill-cord" onclick="selectRoomItem('cord')">
+              <i data-lucide="plug-zap" aria-hidden="true"></i>
+              السلك والمشترك
+            </button>
+            <button type="button" class="room-pill-btn" id="pill-curtains" onclick="selectRoomItem('curtains')">
+              <i data-lucide="armchair" aria-hidden="true"></i>
+              الستائر والأثاث
+            </button>
+          </div>
+        </div>
+
+        <!-- Adjacent Inspection Card -->
+        <aside class="inspector-card" aria-live="polite">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:var(--space-xs);">
+            <h3 id="inspector-title" style="margin:0; font-size:var(--subhead-size); font-weight:800;">النافذة والتهوية</h3>
+            <span class="badge-pill" id="inspector-status-badge">بانتظار التأمين</span>
+          </div>
+
+          <div class="inspector-box danger-box" id="inspector-danger-box">
+            <span class="inspector-box-title">
+              <i data-lucide="alert-circle" aria-hidden="true"></i>
+              الخطر الخفي (الطبقة الحمراء)
+            </span>
+            <p id="inspector-danger-text" style="margin:0;"></p>
+          </div>
+
+          <div class="inspector-box safe-box" id="inspector-safe-box">
+            <span class="inspector-box-title">
+              <i data-lucide="check-circle-2" aria-hidden="true"></i>
+              الحل الصحيح (طبقة الأمان الخضراء)
+            </span>
+            <p id="inspector-safe-text" style="margin:0;"></p>
+          </div>
+
+          <button type="button" class="btn btn-safe" id="btn-secure-item" onclick="secureCurrentRoomItem()">
+            <i data-lucide="shield-check" aria-hidden="true"></i>
+            طبّقتُ الأمان الشتوي لهذا العنصر
+          </button>
+          <p id="room-feedback-msg" class="inline-status" style="margin:0;"></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 2: Golden Rules Quiz + Did You Know -->
+    <section class="section-block" id="section-quiz">
+      <div class="section-header">
+        <h2 class="section-title">٢. تحدي «القواعد الذهبية لسلامة التدفئة»</h2>
+        <p class="section-subtitle">
+          أجيبي عن الأسئلة الستة لتجمعي ٦ نجوم أمان جديدة، وتعلّمي القواعد الذهبية التي تحمي بيتنا في الشتاء.
+        </p>
+      </div>
+
+      <div class="quiz-card card-wrapper">
+        <div class="quiz-nav-pills">
+          <div class="q-dots" id="quiz-dots" role="group" aria-label="أرقام الأسئلة"></div>
+          <span class="badge-pill grape" id="quiz-progress-label">السؤال ١ من ٦</span>
+        </div>
+
+        <h3 class="question-text" id="quiz-question-text"></h3>
+
+        <div class="options-list" id="quiz-options-list"></div>
+
+        <div id="quiz-feedback" class="feedback-banner" style="display:none;" aria-live="polite"></div>
+
+        <div class="quiz-footer-actions">
+          <button type="button" class="btn btn-soft" id="btn-prev-q" onclick="stepQuiz(-1)">
+            <i data-lucide="arrow-right" aria-hidden="true"></i>
+            السؤال السابق
+          </button>
+          <button type="button" class="btn btn-primary" id="btn-next-q" onclick="stepQuiz(1)">
+            السؤال التالي
+            <i data-lucide="arrow-left" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Did You Know 5 Golden Cards -->
+      <div class="section-header" style="padding-top: var(--space-sm);">
+        <h3 style="margin:0; font-size:var(--subhead-size); font-weight:800;">هل تعلم؟ بطاقات القواعد الذهبية الخمس</h3>
+      </div>
+
+      <div class="facts-grid">
+        <article class="fact-card">
+          <span class="fact-title">
+            <i data-lucide="ruler" aria-hidden="true"></i>
+            مسافة متر واحد
+          </span>
+          <p style="margin:0;">تحتاج الدفايات إلى مسافة آمنة نحو متر واحد بعيداً عن الستائر والأثاث والفرش والملابس.</p>
+        </article>
+
+        <article class="fact-card">
+          <span class="fact-title">
+            <i data-lucide="wind" aria-hidden="true"></i>
+            تجنّب الغاز الخفي
+          </span>
+          <p style="margin:0;">غاز أول أكسيد الكربون لا لون له ولا رائحة وقد يصدر من مدافئ الوقود أو الفحم؛ لذا نفتح النافذة قليلاً لتجديد الهواء.</p>
+        </article>
+
+        <article class="fact-card">
+          <span class="fact-title">
+            <i data-lucide="zap-off" aria-hidden="true"></i>
+            سلامة المشترك والأسلاك
+          </span>
+          <p style="margin:0;">توصيل أكثر من جهاز تدفئة بمشترك واحد يسبب سخونة الأسلاك واشتعالها؛ فنخصص مصدراً مناسباً ونتجنب الأسلاك المهترئة.</p>
+        </article>
+
+        <article class="fact-card">
+          <span class="fact-title">
+            <i data-lucide="shirt" aria-hidden="true"></i>
+            الأطفال والملابس
+          </span>
+          <p style="margin:0;">يجب إبعاد الأطفال والحيوانات الأليفة عن الدفاية، وتجفيف الملابس عليها ممنوع تماماً.</p>
+        </article>
+
+        <article class="fact-card">
+          <span class="fact-title">
+            <i data-lucide="bell-ring" aria-hidden="true"></i>
+            الانتباه لعلامات التحذير
+          </span>
+          <p style="margin:0;">رائحة الاحتراق أو الصداع والدوخة في الغرفة تعني التحرك فوراً: أطفئي الجهاز، افتحي النوافذ، اخرجي، وأبلغي الكبار.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: Emergency Action Sequencer -->
+    <section class="section-block" id="section-emergency">
+      <div class="section-header">
+        <h2 class="section-title">٣. تحدي «التصرف السليم عند الخطر»</h2>
+        <p class="section-subtitle">
+          إذا لاحظتِ علامات التحذير في الغرفة، فرتّبي الخطوات الذهبية الأربع بالترتيب الصحيح من خلال الضغط عليها واحدة تلو الأخرى.
+        </p>
+      </div>
+
+      <div class="emergency-card card-wrapper">
+        <div class="warning-signs-row">
+          <span style="font-weight:800; color:var(--error); display:inline-flex; align-items:center; gap:var(--space-xs);">
+            <i data-lucide="siren" aria-hidden="true"></i>
+            علامات التحذير:
+          </span>
+          <span class="badge-pill warm">رائحة احتراق</span>
+          <span class="badge-pill warm">صداع في الغرفة</span>
+          <span class="badge-pill warm">الشعور بالدوخة</span>
+        </div>
+
+        <div class="emergency-grid">
+          <div>
+            <p style="font-weight:800; margin-bottom:var(--space-sm);">اضغطي على الخطوات بالترتيب الصحيح:</p>
+            <div class="step-choices" id="emergency-choices"></div>
+          </div>
+
+          <div>
+            <p style="font-weight:800; margin-bottom:var(--space-sm);">تسلسل خطوات الإنقاذ الآمنة:</p>
+            <div class="step-timeline" id="emergency-timeline"></div>
+          </div>
+        </div>
+
+        <div id="emergency-feedback" class="feedback-banner" style="display:none;" aria-live="polite"></div>
+
+        <div style="display:flex; justify-content:flex-start;">
+          <button type="button" class="btn btn-soft" onclick="resetEmergencySequence()">
+            <i data-lucide="rotate-ccw" aria-hidden="true"></i>
+            إعادة ترتيب الخطوات
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Family Checklist & Safety Code -->
+    <section class="section-block" id="section-certificate">
+      <div class="section-header">
+        <h2 class="section-title">٤. نقاط الفحص مع الأسرة و«كود الأمان»</h2>
+        <p class="section-subtitle">
+          طبّقي نقاط الفحص هذه مع أسرتكِ الكريمة في المنزل، ثم انسخي رسالة المشاركة التي تحمل كود الأمان لإرسالها إلى مجموعة الفصل أو نشرها على لوحة Padlet.
+        </p>
+      </div>
+
+      <div class="final-grid">
+        <div class="checklist-card card-wrapper">
+          <h3 style="margin:0; font-size:var(--subhead-size); font-weight:800;">قائمة الفحص الأسرية والخصوصية</h3>
+
+          <div class="input-group">
+            <label for="student-name" class="input-label">اكتبي اسمكِ ليظهر في شهادة بطلة الأمان ورسالة المشاركة:</label>
+            <input id="student-name" type="text" class="pill-input" placeholder="مثال: نورة" oninput="updateStudentName(this.value)">
+          </div>
+
+          <div id="family-checklist-container" style="display:grid; gap:var(--space-sm);"></div>
+
+          <div style="padding-top:var(--space-sm); display:flex; flex-wrap:wrap; gap:var(--space-sm); align-items:center;">
+            <button type="button" class="btn btn-soft" id="btn-reset-all" onclick="handleFullReset(this)">
+              <i data-lucide="refresh-cw" aria-hidden="true"></i>
+              بدء المغامرة من جديد
+            </button>
+          </div>
+        </div>
+
+        <div class="certificate-card card-wrapper" aria-live="polite">
+          <h3 style="margin:0; font-size:var(--subhead-size); font-weight:800;">بطاقة الإنجاز وكود الأمان</h3>
+
+          <div class="safety-code-box" id="safety-code-box">
+            <span style="font-weight:700;" id="unlock-status-title">أكملي التحديات الأربعة لفتح كود الأمان الخاص بكِ</span>
+            <div class="code-badge" id="safety-code-value"><bdi dir="ltr">AMAN-113-LOCKED</bdi></div>
+            <p id="unlock-remaining-text" style="margin:0; font-size:0.95rem;"></p>
+          </div>
+
+          <div class="input-group">
+            <label for="share-message-box" class="input-label">رسالة المشاركة الجاهزة (WhatsApp / Padlet):</label>
+            <textarea id="share-message-box" class="share-preview" readonly></textarea>
+          </div>
+
+          <button type="button" class="btn btn-primary" id="btn-copy-share" onclick="copyShareMessage()">
+            <i data-lucide="copy" aria-hidden="true"></i>
+            نسخ رسالة المشاركة وكود الأمان
+          </button>
+          <p id="copy-status-msg" class="inline-status" style="margin:0;"></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-credits">
+      <div>محتوى توعوي مستوحى من إذاعة «السلامة من أخطار التدفئة في الشتاء» — مبادرة «وعي يحمي» و«مجتمع عطاء 113»</div>
+      <div>دفؤكنّ في أمانكنّ، وأمانكنّ مسؤوليتنا جميعاً</div>
+    </footer>
+  </main>
+
+  <api-shim></api-shim>
+  <script>
+    const ROOM_ITEMS = {
+      window: {
+        id: `window`,
+        title: `النافذة والتهوية`,
+        danger: `إغلاق النوافذ تماماً عند استخدام مدافئ الوقود أو الفحم قد يسبب تراكم غاز أول أكسيد الكربون الذي لا لون له ولا رائحة.`,
+        safe: `نفتح النافذة قليلاً لتجديد الهواء باستمرار، خاصة عند تشغيل المدافئ التي تعمل بالوقود أو الفحم.`
+      },
+      heater: {
+        id: `heater`,
+        title: `الدفاية`,
+        danger: `ترك الدفاية مشتعلة أثناء النوم أو الخروج، أو وضع الملابس عليها لتجفيفها، أو اقتراب الأطفال والحيوانات الأليفة منها يسبب حرائق وحروقاً.`,
+        safe: `نطفئ الدفاية قبل النوم وعند مغادرة الغرفة، ولا نضع الملابس عليها أبداً، ونبعد الأطفال والحيوانات الأليفة عنها.`
+      },
+      cord: {
+        id: `cord`,
+        title: `السلك والمشترك`,
+        danger: `توصيل أكثر من جهاز تدفئة بمشترك واحد أو استخدام أسلاك مهترئة يؤدي إلى سخونة الأسلاك واشتعالها.`,
+        safe: `نخصص مصدراً كهربائياً مناسباً للدفاية وحدها، ونتجنب تحميل المشترك فوق طاقته أو استخدام الأسلاك المتشققة.`
+      },
+      curtains: {
+        id: `curtains`,
+        title: `الستائر والأثاث`,
+        danger: `قرب الدفاية من الستائر أو الفرش أو الأثاث أو الملابس قد يؤدي إلى اشتعال النار بسرعة.`,
+        safe: `نترك مسافة آمنة لا تقل عن متر واحد بين الدفاية وبين الستائر والأثاث والفرش والملابس.`
+      }
+    };
+
+    const QUIZ_QUESTIONS = [
+      {
+        id: 0,
+        question: `كم المسافة الآمنة التي يجب تركها بين الدفاية وبين الستائر والأثاث والفرش؟`,
+        options: [
+          `نحو متر واحد على الأقل بعيداً عن الأشياء القابلة للاشتعال`,
+          `مسافة قصيرة جداً لتدفئة الستائر والفرش`,
+          `وضع الدفاية ملاصقة للسرير أو الكنب`
+        ],
+        correctIndex: 0,
+        explanation: `أحسنتِ! تحتاج الدفايات إلى مسافة آمنة نحو متر واحد بعيداً عن الستائر والأثاث والفرش والملابس.`
+      },
+      {
+        id: 1,
+        question: `هل وضع الملابس أو تجفيفها على المدفأة تصرف صحيح أم خاطئ؟`,
+        options: [
+          `تصرف صحيح لتجف الملابس بسرعة في الشتاء`,
+          `تصرف خاطئ وخطير؛ لأن تجفيف الملابس على المدفأة ممنوع وقد يسبب اشتعالها`,
+          `تصرف مناسب إذا كانت الملابس رطبة قليلاً`
+        ],
+        correctIndex: 1,
+        explanation: `رائعة! وضع الملابس وتجفيفها على الدفاية ممنوع تماماً لأن الحرارة العالية قد تشعلها وتسبب حريقاً.`
+      },
+      {
+        id: 2,
+        question: `ما التصرف السليم عند توصيل الدفاية الكهربائية بالكهرباء؟`,
+        options: [
+          `توصيل أكثر من دفاية في مشترك واحد لتوفير الوقت`,
+          `استخدام أي سلك قديم أو مهترئ`,
+          `تخصيص مصدر كهربائي مناسب للدفاية وتجنب الأسلاك المهترئة`
+        ],
+        correctIndex: 2,
+        explanation: `ممتاز! تحميل المشترك أكثر من جهاز تدفئة يسبب سخونة الأسلاك واشتعالها؛ لذلك نخصص للدفاية مصدراً مناسباً.`
+      },
+      {
+        id: 3,
+        question: `لماذا نفتح النافذة قليلاً لتجديد الهواء عند استخدام مدفأة الوقود أو الفحم؟`,
+        options: [
+          `لمنع تراكم غاز أول أكسيد الكربون الذي لا لون له ولا رائحة`,
+          `حتى تبرد الغرفة بسرعة كبيرة`,
+          `لإدخال الغبار إلى الغرفة`
+        ],
+        correctIndex: 0,
+        explanation: `أحسنتِ يا ذكية! فتح النافذة قليلاً يجدد الهواء ويحمينا من غاز أول أكسيد الكربون الخفي.`
+      },
+      {
+        id: 4,
+        question: `ماذا نفعل بالدفاية أو المدفأة قبل النوم أو عند مغادرة الغرفة؟`,
+        options: [
+          `نتركها تعمل طوال الليل حتى تبقى الغرفة دافئة`,
+          `نطفئها تماماً اتباعاً لسُنّة النبي ﷺ وحمايةً لأنفسنا وأسرتنا`,
+          `نغطيها بقطعة قماش سميكة`
+        ],
+        correctIndex: 1,
+        explanation: `بارك الله فيكِ! قال رسول الله ﷺ: «لا تتركوا النار في بيوتكم حين تنامون»، وإطفاؤها يحمينا بإذن الله.`
+      },
+      {
+        id: 5,
+        question: `ما القاعدة الصحيحة لحماية الأطفال الصغار والحيوانات الأليفة من الدفاية؟`,
+        options: [
+          `اللعب بجانب الدفاية ولمس شبكها الساخن`,
+          `إبقاؤهم بمسافة آمنة بعيداً عن الدفاية المشتعلة`,
+          `تركهم بمفردهم قرب الأسلاك الكهربائية`
+        ],
+        correctIndex: 1,
+        explanation: `أحسنتِ! يجب أن يبقى الأطفال الصغار والحيوانات الأليفة بعيدين عن الدفاية لتجنب الحروق والأذى.`
+      }
+    ];
+
+    const EMERGENCY_STEPS_CORRECT = [
+      { id: `turnoff`, text: `أطفئي الجهاز أو الدفاية فوراً`, order: 1 },
+      { id: `openwin`, text: `افتحي النوافذ لتجديد الهواء`, order: 2 },
+      { id: `exit`, text: `اخرجي من الغرفة إلى مكان آمن`, order: 3 },
+      { id: `telladults`, text: `أبلغي الكبار في الأسرة فوراً`, order: 4 }
+    ];
+
+    const EMERGENCY_DISPLAY_ORDER = [
+      EMERGENCY_STEPS_CORRECT[2],
+      EMERGENCY_STEPS_CORRECT[0],
+      EMERGENCY_STEPS_CORRECT[3],
+      EMERGENCY_STEPS_CORRECT[1]
+    ];
+
+    const FAMILY_CHECKS = [
+      `تركنا مسافة آمنة نحو متر واحد بين الدفاية والستائر والأثاث.`,
+      `خصصنا مصدراً كهربائياً مناسباً للدفاية وتأكدنا من سلامة الأسلاك.`,
+      `اتفقنا في الأسرة على إطفاء الدفاية قبل النوم وعند مغادرة الغرفة.`,
+      `منعنا وضع الملابس على الدفاية وحرصنا على تهوية الغرفة.`,
+      `تذكّرنا قاعدة الخصوصية: لا نصوّر وجوه أحد دون إذن، ولا نشارك صور بيتنا إلا بموافقة ولي الأمر.`
+    ];
+
+    let gameState = {
+      studentName: ``,
+      roomLayer: `danger`,
+      selectedRoomItem: `window`,
+      securedRoomItems: [],
+      currentQuizIdx: 0,
+      quizAnswers: {},
+      emergencyCompletedSteps: [],
+      familyChecks: [false, false, false, false, false]
+    };
+
+    function toArabicDigits(num) {
+      const digits = [`٠`, `١`, `٢`, `٣`, `٤`, `٥`, `٦`, `٧`, `٨`, `٩`];
+      return String(num).replace(/\d/g, function(d) { return digits[Number(d)]; });
+    }
+
+    function computeSafetyCode() {
+      const roomDone = gameState.securedRoomItems.length === 4;
+      const quizCorrectCount = QUIZ_QUESTIONS.filter(function(q) {
+        return gameState.quizAnswers[q.id] === q.correctIndex;
+      }).length;
+      const quizDone = quizCorrectCount === QUIZ_QUESTIONS.length;
+      const emergencyDone = gameState.emergencyCompletedSteps.length === 4;
+      const familyDone = gameState.familyChecks.every(Boolean);
+      const unlocked = roomDone && quizDone && emergencyDone && familyDone;
+
+      return {
+        unlocked: unlocked,
+        roomDone: roomDone,
+        quizDone: quizDone,
+        quizCorrectCount: quizCorrectCount,
+        emergencyDone: emergencyDone,
+        familyDone: familyDone,
+        code: unlocked ? `AMAN-113-WINTER` : `AMAN-113-LOCKED`
+      };
+    }
+
+    async function persistState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        try {
+          await window.notebookAppApi.setAppState(gameState);
+        } catch (err) {
+          // Ignore transient host errors
+        }
+      }
+    }
+
+    function refreshIcons() {
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function setRoomLayer(layer) {
+      gameState.roomLayer = layer === `safe` ? `safe` : `danger`;
+      renderRoomSection();
+      persistState();
+    }
+
+    function selectRoomItem(itemId) {
+      if (!ROOM_ITEMS[itemId]) return;
+      gameState.selectedRoomItem = itemId;
+      renderRoomSection();
+      persistState();
+    }
+
+    function handleRoomKey(ev, itemId) {
+      if (ev.key === `Enter` || ev.key === ` `) {
+        ev.preventDefault();
+        selectRoomItem(itemId);
+      }
+    }
+
+    function secureCurrentRoomItem() {
+      const itemId = gameState.selectedRoomItem;
+      const msgEl = document.getElementById(`room-feedback-msg`);
+      if (gameState.roomLayer !== `safe`) {
+        gameState.roomLayer = `safe`;
+        if (msgEl) {
+          msgEl.textContent = `أحسنتِ! انتقلنا الآن إلى طبقة الأمان الشتوي الخضراء وتم تأمين «` + ROOM_ITEMS[itemId].title + `».`;
+        }
+      } else if (msgEl) {
+        msgEl.textContent = `رائعة! تم تأمين «` + ROOM_ITEMS[itemId].title + `» وكسبتِ نجمة أمان.`;
+      }
+
+      if (gameState.securedRoomItems.indexOf(itemId) === -1) {
+        gameState.securedRoomItems.push(itemId);
+      }
+
+      renderRoomSection();
+      renderScoreboardAndFinal();
+      persistState();
+    }
+
+    function renderRoomSection() {
+      const svgEl = document.getElementById(`room-svg`);
+      const btnDanger = document.getElementById(`btn-layer-danger`);
+      const btnSafe = document.getElementById(`btn-layer-safe`);
+
+      if (svgEl) {
+        svgEl.classList.remove(`mode-danger`, `mode-safe`);
+        svgEl.classList.add(gameState.roomLayer === `safe` ? `mode-safe` : `mode-danger`);
+      }
+
+      if (btnDanger && btnSafe) {
+        btnDanger.className = `layer-btn` + (gameState.roomLayer === `danger` ? ` active-danger` : ``);
+        btnSafe.className = `layer-btn` + (gameState.roomLayer === `safe` ? ` active-safe` : ``);
+      }
+
+      Object.keys(ROOM_ITEMS).forEach(function(key) {
+        const hotspot = document.getElementById(`hotspot-` + key);
+        const pill = document.getElementById(`pill-` + key);
+        const isSelected = gameState.selectedRoomItem === key;
+        const isSecured = gameState.securedRoomItems.indexOf(key) !== -1;
+
+        if (hotspot) {
+          hotspot.classList.toggle(`is-selected`, isSelected);
+        }
+        if (pill) {
+          pill.classList.toggle(`active`, isSelected);
+          pill.classList.toggle(`secured`, isSecured);
+        }
+      });
+
+      const currentItem = ROOM_ITEMS[gameState.selectedRoomItem] || ROOM_ITEMS.window;
+      const titleEl = document.getElementById(`inspector-title`);
+      const badgeEl = document.getElementById(`inspector-status-badge`);
+      const dangerTextEl = document.getElementById(`inspector-danger-text`);
+      const safeTextEl = document.getElementById(`inspector-safe-text`);
+      const secureBtn = document.getElementById(`btn-secure-item`);
+
+      const isAlreadySecured = gameState.securedRoomItems.indexOf(currentItem.id) !== -1;
+
+      if (titleEl) titleEl.textContent = currentItem.title;
+      if (dangerTextEl) dangerTextEl.textContent = currentItem.danger;
+      if (safeTextEl) safeTextEl.textContent = currentItem.safe;
+
+      if (badgeEl) {
+        badgeEl.textContent = isAlreadySecured ? `تم تأمين العنصر` : `بانتظار التأمين`;
+        badgeEl.className = `badge-pill` + (isAlreadySecured ? ` safe` : ``);
+      }
+
+      if (secureBtn) {
+        secureBtn.disabled = isAlreadySecured;
+        secureBtn.innerHTML = isAlreadySecured
+          ? `<i data-lucide="check-circle-2" aria-hidden="true"></i> تم تأمين هذا العنصر بنجاح`
+          : `<i data-lucide="shield-check" aria-hidden="true"></i> طبّقتُ الأمان الشتوي لهذا العنصر`;
+      }
+
+      refreshIcons();
+    }
+
+    function jumpToQuiz(idx) {
+      if (idx < 0 || idx >= QUIZ_QUESTIONS.length) return;
+      gameState.currentQuizIdx = idx;
+      renderQuizSection();
+      persistState();
+    }
+
+    function stepQuiz(delta) {
+      jumpToQuiz(gameState.currentQuizIdx + delta);
+    }
+
+    function answerQuiz(optionIdx) {
+      const q = QUIZ_QUESTIONS[gameState.currentQuizIdx];
+      if (!q) return;
+      gameState.quizAnswers[q.id] = optionIdx;
+      renderQuizSection();
+      renderScoreboardAndFinal();
+      persistState();
+    }
+
+    function renderQuizSection() {
+      const dotsEl = document.getElementById(`quiz-dots`);
+      const labelEl = document.getElementById(`quiz-progress-label`);
+      const qTextEl = document.getElementById(`quiz-question-text`);
+      const optsEl = document.getElementById(`quiz-options-list`);
+      const fbEl = document.getElementById(`quiz-feedback`);
+      const prevBtn = document.getElementById(`btn-prev-q`);
+      const nextBtn = document.getElementById(`btn-next-q`);
+
+      const q = QUIZ_QUESTIONS[gameState.currentQuizIdx] || QUIZ_QUESTIONS[0];
+      const chosen = gameState.quizAnswers[q.id];
+      const hasAnswered = typeof chosen === `number`;
+      const isCorrect = hasAnswered && chosen === q.correctIndex;
+
+      if (dotsEl) {
+        dotsEl.innerHTML = QUIZ_QUESTIONS.map(function(item, idx) {
+          const ans = gameState.quizAnswers[item.id];
+          let cls = `q-dot-btn`;
+          if (idx === gameState.currentQuizIdx) cls += ` current`;
+          else if (typeof ans === `number` && ans === item.correctIndex) cls += ` answered-ok`;
+          else if (typeof ans === `number`) cls += ` answered-try`;
+          return `<button type="button" class="` + cls + `" onclick="jumpToQuiz(` + idx + `)" aria-label="السؤال ` + toArabicDigits(idx + 1) + `">` + toArabicDigits(idx + 1) + `</button>`;
+        }).join(``);
+      }
+
+      if (labelEl) {
+        labelEl.textContent = `السؤال ` + toArabicDigits(gameState.currentQuizIdx + 1) + ` من ` + toArabicDigits(QUIZ_QUESTIONS.length);
+      }
+
+      if (qTextEl) {
+        qTextEl.textContent = q.question;
+      }
+
+      if (optsEl) {
+        optsEl.innerHTML = q.options.map(function(optText, idx) {
+          let cls = `option-btn`;
+          let iconHtml = ``;
+          if (hasAnswered) {
+            if (idx === q.correctIndex && isCorrect) {
+              cls += ` opt-correct`;
+              iconHtml = `<i data-lucide="check-circle-2" aria-hidden="true"></i>`;
+            } else if (idx === chosen && !isCorrect) {
+              cls += ` opt-wrong`;
+              iconHtml = `<i data-lucide="x-circle" aria-hidden="true"></i>`;
+            }
+          }
+          return `<button type="button" class="` + cls + `" onclick="answerQuiz(` + idx + `)"><span>` + optText + `</span>` + iconHtml + `</button>`;
+        }).join(``);
+      }
+
+      if (fbEl) {
+        if (!hasAnswered) {
+          fbEl.style.display = `none`;
+        } else if (isCorrect) {
+          fbEl.style.display = `flex`;
+          fbEl.className = `feedback-banner is-correct`;
+          fbEl.innerHTML = `<i data-lucide="sparkles" aria-hidden="true" style="flex-shrink:0; margin-top:3px;"></i><span>` + q.explanation + `</span>`;
+        } else {
+          fbEl.style.display = `flex`;
+          fbEl.className = `feedback-banner is-hint`;
+          fbEl.innerHTML = `<i data-lucide="lightbulb" aria-hidden="true" style="flex-shrink:0; margin-top:3px;"></i><span>محاولة جميلة يا بطلة! فكّري في سلامة البيت وحماية الأسرة ثم اختاري الإجابة الأكثر أماناً.</span>`;
+        }
+      }
+
+      if (prevBtn) prevBtn.disabled = gameState.currentQuizIdx === 0;
+      if (nextBtn) nextBtn.disabled = gameState.currentQuizIdx === QUIZ_QUESTIONS.length - 1;
+
+      refreshIcons();
+    }
+
+    function selectEmergencyStep(stepId) {
+      const nextExpectedOrder = gameState.emergencyCompletedSteps.length + 1;
+      const chosenStep = EMERGENCY_STEPS_CORRECT.find(function(s) { return s.id === stepId; });
+      const fbEl = document.getElementById(`emergency-feedback`);
+      if (!chosenStep) return;
+
+      if (gameState.emergencyCompletedSteps.indexOf(stepId) !== -1) return;
+
+      if (chosenStep.order === nextExpectedOrder) {
+        gameState.emergencyCompletedSteps.push(stepId);
+        if (fbEl) {
+          fbEl.style.display = `flex`;
+          fbEl.className = `feedback-banner is-correct`;
+          if (gameState.emergencyCompletedSteps.length === 4) {
+            fbEl.innerHTML = `<i data-lucide="award" aria-hidden="true" style="flex-shrink:0; margin-top:3px;"></i><span>أحسنتِ يا بطلة الطوارئ! رتّبتِ الخطوات الأربع بالترتيب الصحيح تماماً وحصلتِ على ٤ نجوم أمان.</span>`;
+          } else {
+            fbEl.innerHTML = `<i data-lucide="check-circle-2" aria-hidden="true" style="flex-shrink:0; margin-top:3px;"></i><span>خطوة ممتازة! استمرّي في اختيار الخطوة رقم ` + toArabicDigits(gameState.emergencyCompletedSteps.length + 1) + `.</span>`;
+          }
+        }
+        renderEmergencySection();
+        renderScoreboardAndFinal();
+        persistState();
+      } else {
+        if (fbEl) {
+          fbEl.style.display = `flex`;
+          fbEl.className = `feedback-banner is-hint`;
+          let hintText = `فكّري جيداً يا بطلة: ما الخطوة الأهم الآن؟`;
+          if (nextExpectedOrder === 1) hintText = `ابدئي أولاً بإيقاف مصدر الخطر: أطفئي الجهاز أو الدفاية فوراً!`;
+          else if (nextExpectedOrder === 2) hintText = `بعد إطفاء الجهاز، نحتاج إلى تجديد الهواء بفتح النوافذ!`;
+          else if (nextExpectedOrder === 3) hintText = `الآن بعد فتح النوافذ، اخرجي من الغرفة إلى مكان آمن!`;
+          fbEl.innerHTML = `<i data-lucide="lightbulb" aria-hidden="true" style="flex-shrink:0; margin-top:3px;"></i><span>` + hintText + `</span>`;
+          refreshIcons();
+        }
+      }
+    }
+
+    function resetEmergencySequence() {
+      gameState.emergencyCompletedSteps = [];
+      const fbEl = document.getElementById(`emergency-feedback`);
+      if (fbEl) fbEl.style.display = `none`;
+      renderEmergencySection();
+      renderScoreboardAndFinal();
+      persistState();
+    }
+
+    function renderEmergencySection() {
+      const choicesEl = document.getElementById(`emergency-choices`);
+      const timelineEl = document.getElementById(`emergency-timeline`);
+
+      if (choicesEl) {
+        choicesEl.innerHTML = EMERGENCY_DISPLAY_ORDER.map(function(step) {
+          const isUsed = gameState.emergencyCompletedSteps.indexOf(step.id) !== -1;
+          return `<button type="button" class="step-choice-btn` + (isUsed ? ` used` : ``) + `" ` + (isUsed ? `disabled` : ``) + ` onclick="selectEmergencyStep('` + step.id + `')">
+            <span>` + step.text + `</span>
+            <i data-lucide="` + (isUsed ? `check-circle-2` : `mouse-pointer-click`) + `" aria-hidden="true"></i>
+          </button>`;
+        }).join(``);
+      }
+
+      if (timelineEl) {
+        timelineEl.innerHTML = [1, 2, 3, 4].map(function(slotNum, idx) {
+          const stepId = gameState.emergencyCompletedSteps[idx];
+          const stepObj = stepId ? EMERGENCY_STEPS_CORRECT.find(function(s) { return s.id === stepId; }) : null;
+          return `<div class="timeline-slot` + (stepObj ? ` filled` : ``) + `">
+            <span class="slot-num">` + toArabicDigits(slotNum) + `</span>
+            <span style="font-weight:700;">` + (stepObj ? stepObj.text : `اختاري الخطوة رقم ` + toArabicDigits(slotNum)) + `</span>
+          </div>`;
+        }).join(``);
+      }
+
+      refreshIcons();
+    }
+
+    function toggleFamilyCheck(index, checked) {
+      gameState.familyChecks[index] = Boolean(checked);
+      renderScoreboardAndFinal();
+      persistState();
+    }
+
+    function updateStudentName(name) {
+      gameState.studentName = String(name || ``);
+      renderScoreboardAndFinal();
+      persistState();
+    }
+
+    function renderFamilyChecklist() {
+      const container = document.getElementById(`family-checklist-container`);
+      if (!container) return;
+      container.innerHTML = FAMILY_CHECKS.map(function(text, idx) {
+        const checkedAttr = gameState.familyChecks[idx] ? `checked` : ``;
+        return `<label class="check-item">
+          <input type="checkbox" ` + checkedAttr + ` onchange="toggleFamilyCheck(` + idx + `, this.checked)">
+          <span style="font-weight:600;">` + text + `</span>
+        </label>`;
+      }).join(``);
+
+      const nameInput = document.getElementById(`student-name`);
+      if (nameInput && nameInput.value !== gameState.studentName) {
+        nameInput.value = gameState.studentName;
+      }
+    }
+
+    function renderScoreboardAndFinal() {
+      const status = computeSafetyCode();
+      const starsCount = gameState.securedRoomItems.length + status.quizCorrectCount + gameState.emergencyCompletedSteps.length;
+      const totalStars = 14;
+      const checkedCount = gameState.familyChecks.filter(Boolean).length;
+      const totalProgressPoints = starsCount + checkedCount;
+      const maxProgressPoints = totalStars + FAMILY_CHECKS.length;
+      const percent = Math.round((totalProgressPoints / maxProgressPoints) * 100);
+
+      const statStarsEl = document.getElementById(`stat-stars`);
+      const statPercentEl = document.getElementById(`stat-percent`);
+      const progressFillEl = document.getElementById(`progress-fill`);
+      const statCodeEl = document.getElementById(`stat-code-status`);
+
+      if (statStarsEl) statStarsEl.textContent = toArabicDigits(starsCount) + ` / ` + toArabicDigits(totalStars) + ` نجمة`;
+      if (statPercentEl) statPercentEl.textContent = toArabicDigits(percent) + `%`;
+      if (progressFillEl) progressFillEl.style.width = percent + `%`;
+      if (statCodeEl) {
+        statCodeEl.textContent = status.unlocked ? `تم فتح الكود!` : `قيد التحدي`;
+        statCodeEl.className = `stat-value` + (status.unlocked ? ` safe` : ``);
+      }
+
+      const codeBox = document.getElementById(`safety-code-box`);
+      const unlockTitle = document.getElementById(`unlock-status-title`);
+      const codeValEl = document.getElementById(`safety-code-value`);
+      const remTextEl = document.getElementById(`unlock-remaining-text`);
+      const shareBox = document.getElementById(`share-message-box`);
+      const cleanName = gameState.studentName.trim() || `بطلة الأمان`;
+
+      if (codeBox) codeBox.classList.toggle(`unlocked`, status.unlocked);
+      if (codeValEl) codeValEl.innerHTML = `<bdi dir="ltr">` + status.code + `</bdi>`;
+
+      if (unlockTitle) {
+        unlockTitle.textContent = status.unlocked
+          ? `مبارك لكِ يا ` + cleanName + `! حصلتِ على كود الأمان الشتوي:`
+          : `أكملي التحديات الأربعة لفتح كود الأمان الخاص بكِ`;
+      }
+
+      if (remTextEl) {
+        if (status.unlocked) {
+          remTextEl.textContent = `أتممتِ جميع مراحل المغامرة بنجاح وطبّقتِ الفحص مع أسرتكِ.`;
+        } else {
+          const missing = [];
+          if (!status.roomDone) missing.push(`تأمين عناصر الغرفة الأربعة (` + toArabicDigits(gameState.securedRoomItems.length) + `/٤)`);
+          if (!status.quizDone) missing.push(`إجابة الأسئلة الستة (` + toArabicDigits(status.quizCorrectCount) + `/٦)`);
+          if (!status.emergencyDone) missing.push(`ترتيب خطوات الخطر (` + toArabicDigits(gameState.emergencyCompletedSteps.length) + `/٤)`);
+          if (!status.familyDone) missing.push(`نقاط الفحص الأسرية (` + toArabicDigits(checkedCount) + `/٥)`);
+          remTextEl.textContent = `المتبقي: ` + missing.join(` • `);
+        }
+      }
+
+      if (shareBox) {
+        shareBox.value = `أنا الطالبة ` + cleanName + `، شاركتُ مع أسرتي في لعبة «غرفتي الشتوية الآمنة» ضمن مبادرة #وعي_يحمي و #مجتمع_عطاء_113، وتعلّمتُ القواعد الذهبية للتدفئة الآمنة والتصرف السليم عند الخطر! كود الأمان الخاص بي: ` + status.code;
+      }
+    }
+
+    async function copyShareMessage() {
+      const shareBox = document.getElementById(`share-message-box`);
+      const statusMsg = document.getElementById(`copy-status-msg`);
+      if (!shareBox) return;
+
+      const textToCopy = shareBox.value;
+      let copied = false;
+
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === `function`) {
+        try {
+          await navigator.clipboard.writeText(textToCopy);
+          copied = true;
+        } catch (err) {
+          copied = false;
+        }
+      }
+
+      if (!copied) {
+        shareBox.focus();
+        shareBox.select();
+        try {
+          copied = document.execCommand(`copy`);
+        } catch (err) {
+          copied = false;
+        }
+      }
+
+      if (statusMsg) {
+        statusMsg.textContent = copied
+          ? `تم نسخ رسالة المشاركة بنجاح! شاركيها في مجموعة الفصل أو لوحة Padlet بعد موافقة ولي أمرك.`
+          : `تم تحديد النص في المربع أعلاه، يمكنكِ نسخه ولصقه في مجموعة الفصل أو لوحة Padlet.`;
+      }
+    }
+
+    function handleFullReset(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.innerHTML = `<i data-lucide="alert-circle" aria-hidden="true"></i> اضغطي مرة أخرى لتأكيد البدء من جديد`;
+        refreshIcons();
+        return;
+      }
+
+      btn.dataset.armed = `false`;
+      btn.innerHTML = `<i data-lucide="refresh-cw" aria-hidden="true"></i> بدء المغامرة من جديد`;
+
+      gameState = {
+        studentName: ``,
+        roomLayer: `danger`,
+        selectedRoomItem: `window`,
+        securedRoomItems: [],
+        currentQuizIdx: 0,
+        quizAnswers: {},
+        emergencyCompletedSteps: [],
+        familyChecks: [false, false, false, false, false]
+      };
+
+      const roomFeedback = document.getElementById(`room-feedback-msg`);
+      if (roomFeedback) roomFeedback.textContent = ``;
+      const emFeedback = document.getElementById(`emergency-feedback`);
+      if (emFeedback) emFeedback.style.display = `none`;
+      const copyStatus = document.getElementById(`copy-status-msg`);
+      if (copyStatus) copyStatus.textContent = ``;
+
+      renderAll();
+      persistState();
+    }
+
+    function renderAll() {
+      renderRoomSection();
+      renderQuizSection();
+      renderEmergencySection();
+      renderFamilyChecklist();
+      renderScoreboardAndFinal();
+      refreshIcons();
+    }
+
+    async function initApp() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            gameState = {
+              studentName: typeof saved.studentName === `string` ? saved.studentName : ``,
+              roomLayer: saved.roomLayer === `safe` ? `safe` : `danger`,
+              selectedRoomItem: ROOM_ITEMS[saved.selectedRoomItem] ? saved.selectedRoomItem : `window`,
+              securedRoomItems: Array.isArray(saved.securedRoomItems) ? saved.securedRoomItems : [],
+              currentQuizIdx: typeof saved.currentQuizIdx === `number` ? saved.currentQuizIdx : 0,
+              quizAnswers: saved.quizAnswers && typeof saved.quizAnswers === `object` ? saved.quizAnswers : {},
+              emergencyCompletedSteps: Array.isArray(saved.emergencyCompletedSteps) ? saved.emergencyCompletedSteps : [],
+              familyChecks: Array.isArray(saved.familyChecks) && saved.familyChecks.length === 5 ? saved.familyChecks : [false, false, false, false, false]
+            };
+          }
+        } catch (err) {
+          // Use default empty state
+        }
+      }
+
+      renderAll();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    initApp();
+  </script>
+</body>
+</html>
